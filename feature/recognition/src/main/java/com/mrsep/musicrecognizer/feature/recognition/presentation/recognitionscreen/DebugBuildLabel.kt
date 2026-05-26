@@ -14,9 +14,9 @@ internal fun DebugBuildLabel(
     modifier: Modifier = Modifier
 ) {
     val context = LocalContext.current
-    val appVersion = "Version ${context.getAppVersionName()}"
+    val appVersion = "Версія ${context.getAppVersionName()}"
     Text(
-        text = "$appVersion\nDevelopment build",
+        text = appVersion,
         modifier = modifier.alpha(0.8f),
         style = MaterialTheme.typography.bodySmall.copy(
             fontFamily = FontFamily.Monospace

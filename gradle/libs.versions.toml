@@ -11,6 +11,7 @@ acra = "5.13.1"
 androidGradlePlugin = "9.2.1"
 androidTools = "32.2.1"
 androidxActivity = "1.13.0"
+androidxAppcompat = "1.7.0"
 androidxComposeBom = "2026.05.01"
 androidxCore = "1.18.0"
 androidxCoreSplashscreen = "1.2.0"
@@ -60,6 +61,7 @@ acra-core = { group = "ch.acra", name = "acra-core", version.ref = "acra" }
 acra-mail = { group = "ch.acra", name = "acra-mail", version.ref = "acra" }
 acra-dialog = { group = "ch.acra", name = "acra-dialog", version.ref = "acra" }
 androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "androidxActivity" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "androidxAppcompat" }
 androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "androidxComposeBom" }
 androidx-compose-material = { group = "androidx.compose.material", name = "material" }
 androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }

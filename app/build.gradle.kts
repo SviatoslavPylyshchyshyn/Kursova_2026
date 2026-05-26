@@ -16,7 +16,7 @@ android {
     defaultConfig {
         applicationId = "com.mrsep.musicrecognizer"
         versionCode = 41
-        versionName = "1.16.0"
+        versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -32,8 +32,8 @@ android {
     buildTypes {
         debug {
             applicationIdSuffix = ".debug"
-            versionNameSuffix = "-debug"
-            resValue("string", "app_name", "Audile[Debug]")
+            versionNameSuffix = ""
+            resValue("string", "app_name", "Muzreco")
         }
         release {
             isMinifyEnabled = true
@@ -56,8 +56,15 @@ android {
     }
     androidResources {
         generateLocaleConfig = true
-        // Excluded unfinished translations: "br", "ca", "el", "fa", "gu", "ro", "vi"
-        localeFilters += listOf("en", "ar", "cs", "de", "es", "et", "fr", "gl", "hu", "it", "iw", "nl", "pl", "pt", "pt-rBR", "ru", "sk", "tr", "uk", "zh-rCN")
+        localeFilters += listOf("en", "uk", "tr")
+    }
+}
+
+androidComponents {
+    onVariants { variant ->
+        variant.outputs.forEach { output ->
+            output.outputFileName.set("Muzreco-${variant.name}.apk")
+        }
     }
 }
 

@@ -54,7 +54,7 @@
     <string name="permissions_denied_open_settings">Відкрити налаштування</string>
     <string name="permission_granted">Дозвіл надано</string>
     <string name="onboarding_welcome">Ласкаво просимо</string>
-    <string name="onboarding_welcome_message">Audile — це застосунок для розпізнавання музики, який допоможе вам швидко та точно розпізнати музику, що відтворюється поруч.</string>
+    <string name="onboarding_welcome_message">Muzreco — це застосунок для розпізнавання музики, який допоможе вам швидко та точно розпізнати музику, що відтворюється поруч.</string>
     <string name="onboarding_permission_message">Для належної роботи програми потрібен дозвіл на запис аудіо. Надаючи цей дозвіл, ви погоджуєтеся з тим, що ваші записані дані будуть використані <![CDATA[<a href="%1$s">віддаленою службою</a>]]> для розпізнавання музики. Програма не використовує ці дані для жодних інших цілей.</string>
     <string name="onboarding_token_message">Застосунок використовує службу розпізнавання музики AudD, яка не є безкоштовною та вимагає спеціального токена API. Зареєструйтесь <![CDATA[<a href="%1$s">тут</a>]]>, щоб отримати свій 14-денний пробний токен, якщо у вас його ще немає.</string>
     <string name="onboarding_token_skip_message">Пропуск цього кроку обмежить ваші щоденні розпізнавання, але ви завжди можете вказати свій особистий токен пізніше в налаштуваннях.</string>
@@ -214,6 +214,12 @@
     <string name="pref_title_manage_notifications">Менеджер сповіщень</string>
     <string name="pref_title_notification_service">Служба сповіщень</string>
     <string name="pref_subtitle_notification_service">Керування розпізнаванням за допомогою сповіщень</string>
+    <string name="pref_title_language">Мова</string>
+    <string name="language_dialog_title">Виберіть мову</string>
+    <string name="language_name_system">Системна</string>
+    <string name="language_name_en">English (Англійська)</string>
+    <string name="language_name_uk">Українська</string>
+    <string name="language_name_tr">Türkçe (Турецька)</string>
     <string name="pref_group_appearance">Зовнішній вигляд</string>
     <string name="pref_title_use_grid_layout">Використовувати макет сітки</string>
     <string name="pref_title_show_recognition_date">Показати дату розпізнавання</string>
@@ -259,9 +265,9 @@
     <string name="about_pref_subtitle_privacy_policy">Дізнайтеся більше про те, як застосунок обробляє ваші дані</string>
     <string name="about_pref_title_license">Ліцензія</string>
     <string name="about_pref_title_licenses">Ліцензії</string>
-    <string name="about_pref_subtitle_license">Audile ліцензовано за ліцензією GNU GPLv3 або пізнішої версії</string>
+    <string name="about_pref_subtitle_license">Muzreco ліцензовано за ліцензією GNU GPLv3 або пізнішої версії</string>
     <string name="about_pref_title_third_licenses">Ліцензії третіх сторін</string>
-    <string name="about_pref_subtitle_third_licenses">Ліцензії сторонніх бібліотек, що використовуються Audile</string>
+    <string name="about_pref_subtitle_third_licenses">Ліцензії сторонніх бібліотек, що використовуються Muzreco</string>
     <string name="notification_button_disable_service">Зупинити обслуговування</string>
     <string name="notification_button_show_lyrics">Показати текст пісні</string>
     <string name="notification_channel_name_control">Керування сповіщеннями</string>
@@ -272,7 +278,7 @@
     <string name="notification_channel_desc_background_result">Показує результати пошуку пісень, коли програма згорнута або ви не перебуваєте на екрані розпізнавання</string>
     <string name="notification_channel_name_scheduled_result">Результати запланованих визнань пісень</string>
     <string name="notification_channel_desc_scheduled_result">Показує результати розпізнавання пісень, запланованих офлайн або в інших випадках</string>
-    <string name="crash_dialog_title">В Audile стався збій</string>
+    <string name="crash_dialog_title">В Muzreco стався збій</string>
     <string name="crash_dialog_message">Сталася неочікувана помилка, яка спричинила зупинку програми. Бажаєте надіслати звіт про помилку електронною поштою, щоб допомогти вирішити проблему?</string>
     <string name="crash_dialog_comment_prompt">Ви можете додати додаткову інформацію тут:</string>
     <string name="crash_dialog_button_send">Надіслати</string>

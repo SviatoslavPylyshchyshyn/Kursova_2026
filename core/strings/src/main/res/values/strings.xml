@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name" translatable="false">Audile</string>
+    <string name="app_name" translatable="false">Muzreco</string>
     <string name="format_file_provider_authority" translatable="false">%s.fileprovider</string>
     <string name="main_screen_tap_to_recognize">Tap to recognize</string>
     <string name="main_screen_listening">Listening</string>
@@ -239,6 +239,12 @@
     <string name="pref_title_manage_notifications">Manage notifications</string>
     <string name="pref_title_notification_service">Notification service</string>
     <string name="pref_subtitle_notification_service">Control recognition from notifications</string>
+    <string name="pref_title_language">Language</string>
+    <string name="language_dialog_title">Select language</string>
+    <string name="language_name_system">System default</string>
+    <string name="language_name_en">English</string>
+    <string name="language_name_uk">Українська</string>
+    <string name="language_name_tr">Türkçe</string>
     <string name="pref_group_appearance">Appearance</string>
     <string name="pref_title_use_grid_layout">Use grid layout</string>
     <string name="pref_title_show_recognition_date">Show recognition date</string>

@@ -193,6 +193,17 @@ internal fun PreferencesScreen(
                     HorizontalDivider(modifier = Modifier.alpha(0.2f))
                     Spacer(Modifier.height(16.dp))
                     PreferenceGroup(title = stringResource(StringsR.string.pref_group_appearance)) {
+                        var showLanguageDialog by rememberSaveable { mutableStateOf(false) }
+                        PreferenceClickableItem(
+                            title = stringResource(StringsR.string.pref_title_language),
+                            onItemClick = { showLanguageDialog = true }
+                        )
+                        if (showLanguageDialog) {
+                            LanguageDialog(
+                                onDismissClick = { showLanguageDialog = false }
+                            )
+                        }
+
                         var showThemeDialog by rememberSaveable { mutableStateOf(false) }
                         PreferenceClickableItem(
                             title = stringResource(StringsR.string.pref_title_theme),
@@ -254,10 +265,6 @@ internal fun PreferencesScreen(
                             title = stringResource(StringsR.string.pref_title_backup_and_restore),
                             subtitle = stringResource(StringsR.string.pref_subtitle_backup_and_restore),
                             onItemClick = onNavigateToBackupRestoreScreen
-                        )
-                        PreferenceClickableItem(
-                            title = stringResource(StringsR.string.pref_title_about_app),
-                            onItemClick = onNavigateToAboutScreen
                         )
                         if (showDeveloperOptions) {
                             PreferenceClickableItem(
